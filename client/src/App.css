@@ -1,0 +1,169 @@
+.hero {
+  background: #003366;
+  color: #fff;
+  text-align: center;
+  padding: 4rem 2rem;
+  margin: -2rem -2rem 3rem -2rem;
+  border-radius: 0 0 20px 20px;
+}
+
+.hero h1 {
+  color: #fff;
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+}
+
+.categories-preview h2, .featured-products h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.products-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 2rem 0;
+  gap: 1rem;
+}
+
+.about-content {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 10px;
+}
+
+.about-content h3 {
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  color: #fc9900;
+}
+
+.about-content ul {
+  list-style: none;
+  padding: 0;
+}
+
+.about-content li {
+  padding: 0.8rem 0;
+  border-bottom: 1px solid #eee;
+}
+
+.contact-form {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 10px;
+}
+
+.admin-login-form {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 10px;
+  text-align: left;
+}
+
+.login-hint {
+  background: #e3f2fd;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-top: 2rem;
+  border-left: 4px solid #2196F3;
+}
+
+.login-hint p {
+  margin: 0.3rem 0;
+  color: #1976D2;
+}
+
+.dashboard-cards {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.dashboard-card {
+  background: #667eea;
+  color: white;
+  padding: 2rem;
+  border-radius: 10px;
+  min-width: 280px;
+}
+
+.dashboard-card h3 {
+  color: white;
+  margin-bottom: 1rem;
+}
+
+.dashboard-link {
+  display: inline-block;
+  background: white;
+  color: #667eea;
+  padding: 0.8rem 1.8rem;
+  border-radius: 25px;
+  font-weight: 600;
+}
+
+.not-logged-in {
+  background: #fff3cd;
+  padding: 3rem;
+  border-radius: 10px;
+  margin-top: 2rem;
+}
+
+.btn-login {
+  display: inline-block;
+  background: #fc9900;
+  color: white;
+  padding: 0.8rem 1.8rem;
+  border-radius: 6px;
+  margin-top: 1rem;
+  font-weight: 600;
+}
+
+.admin-form {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 10px;
+  max-width: 600px;
+  margin: 2rem auto;
+}
+
+.category-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  padding: 1rem;
+  background: #fff;
+  border-radius: 10px;
+}
+
+.item-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 3rem 1.5rem;
+    margin: -1rem -1rem 2rem -1rem;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .products-header {
+    flex-direction: column;
+  }
+
+  .category-item {
+    flex-direction: column;
+  }
+}
